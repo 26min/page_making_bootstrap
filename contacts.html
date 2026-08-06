@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Demo - Контакты</title>
+    <!-- ИСПРАВЛЕНО: Подключен правильный удаленный репозиторий Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<div class="container-fluid p-0">
+    <div class="row g-0">
+
+        <!-- ЛЕВАЯ КОЛОНКА (Остается нетронутой и зафиксированной) -->
+        <div class="col-2 bg-dark text-white p-4 d-flex flex-column justify-content-between"
+             style="position: fixed; height: 100vh; left: 0; top: 0; z-index: 1000;">
+
+            <!-- Меню сверху -->
+            <!-- ИСПРАВЛЕНО: Удален лишний знак < из этой строки -->
+            <div>
+                <h3 class="text-white mb-4">Меню</h3>
+                <div class="list-group list-group-flush">
+                    <a href="/index" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🏠 Главная</a>
+                    <a href="/catalog" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🗂️ Каталог</a>
+                    <a href="/category" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">📦 Категории</a>
+                    <a href="/contacts" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">📞 Контакты</a>
+                </div> <!-- ИСПРАВЛЕНО: Заменили ошибочный </ul> на правильный </div> -->
+            </div>
+
+            <!-- Пользователь строго снизу -->
+            <div>
+                <hr class="text-secondary mb-3">
+                <details class="text-white" style="cursor: pointer;">
+                    <summary class="d-flex align-items-center list-unstyled text-white">
+                        <span class="me-2" style="font-size: 1.3rem; min-width: 24px; display: inline-block;">👤</span>
+                        <span class="fw-bold text-truncate small">Пользователь</span>
+                        <small class="text-muted ms-auto">▲</small>
+                    </summary>
+                    <div class="mt-2 ps-4">
+                        <a href="#" class="d-block text-white text-decoration-none py-1 small">👤 Профиль</a>
+                        <a href="#" class="d-block text-danger text-decoration-none py-1 small">🚪 Выход</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ КОЛОНКА (ЧЕТВЕРТОЕ ЗАДАНИЕ: КОНТАКТЫ) -->
+        <div class="col-10 offset-2 p-4">
+
+            <h2 class="text-center">Контакты</h2>
+            <h6 class="text-center text-muted mb-5">Свяжитесь с нами или узнайте больше о создателе сайта</h6>
+
+            <div class="row g-5">
+
+                <!-- ЛЕВАЯ СТОРOНА: Форма обратной связи -->
+                <div class="col-md-6">
+                    <div class="card p-4 shadow-sm">
+                        <h4 class="mb-4 text-dark fw-bold">Напишите нам</h4>
+                        <form>
+                            <!-- Поле: Имя -->
+                            <div class="mb-3">
+                                <label for="userName" class="form-label text-muted small fw-bold">Имя</label>
+                                <input type="text" class="form-control" id="userName" placeholder="Введите ваше имя">
+                            </div>
+
+                            <!-- Поле: Email -->
+                            <div class="mb-3">
+                                <label for="userEmail" class="form-label text-muted small fw-bold">Email</label>
+                                <input type="email" class="form-control" id="userEmail" placeholder="name@example.com">
+                            </div>
+
+                            <!-- Поле: Сообщение -->
+                            <div class="mb-4">
+                                <label for="userMessage" class="form-label text-muted small fw-bold">Сообщение</label>
+                                <textarea class="form-control" id="userMessage" rows="4" placeholder="Ваше сообщение..."></textarea>
+                            </div>
+
+                            <!-- Кнопка отправки -->
+                            <button type="button" class="btn btn-dark w-100">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- ПРАВАЯ СТОРOНА: Текст разработчика -->
+                <div class="col-md-6 d-flex flex-column justify-content-center">
+                    <div class="p-3">
+                        <h4 class="mb-3 text-dark fw-bold">Наши контакты</h4>
+                        <p class="text-muted lh-lg">
+                          Куча текста
+                        </p>
+                        <p class="text-muted lh-lg">
+                            Куча текста
+                        </p>
+                    </div>
+                </div>
+
+            </div> <!-- Конец строки row -->
+        </div> <!-- Конец правой колонки col-10 -->
+
+    </div>
+</div>
+
+</body>
+</html>

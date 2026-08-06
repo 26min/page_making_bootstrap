@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Catalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+</head>
+<body>
+
+<div class="container-fluid p-0">
+    <div class="row g-0">
+
+        <!-- ЛЕВАЯ КОЛОНКА -->
+        <!-- position: fixed намертво фиксирует её на экране. col-2 задает ширину -->
+        <div class="col-2 bg-dark text-white p-4 d-flex flex-column justify-content-between"
+             style="position: fixed; height: 100vh; left: 0; top: 0; z-index: 1000;">
+
+            <!-- Меню сверху -->
+            <div>
+                <h3 class="text-white mb-4">Меню</h3>
+                    <div class="list-group list-group-flush">
+                        <!-- Теперь при клике браузер будет запрашивать у сервера нужный файл -->
+                        <a href="/index" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🏠 Главная</a>
+                        <a href="/catalog" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🗂️ Каталог</a>
+                        <a href="/category" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">📦 Категории</a>
+                        <a href="/contacts" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">📞 Контакты</a>
+                    </div>
+
+            </div>
+
+            <!-- Пользователь строго снизу -->
+            <div>
+                <hr class="text-secondary mb-3">
+                <details class="text-white" style="cursor: pointer;">
+                    <summary class="d-flex align-items-center list-unstyled text-white">
+                        <span class="me-2" style="font-size: 1.3rem; min-width: 24px; display: inline-block;">👤</span>
+                        <span class="fw-bold text-truncate small">Пользователь</span>
+                        <small class="text-muted ms-auto">▲</small>
+                    </summary>
+                    <div class="mt-2 ps-4">
+                        <a href="#" class="d-block text-white text-decoration-none py-1 small">👤 Профиль</a>
+                        <a href="#" class="d-block text-danger text-decoration-none py-1 small">🚪 Выход</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ КОЛОНКА (КОНТЕНТ) -->
+        <!-- offset-2 сдвигает контент вправо, чтобы он не заезжал под зафиксированное меню -->
+        <div class="col-10 offset-2 p-4">
+
+            <h2 class="text-center">Каталог</h2>
+
+            <!-- Сетка 2х2 (col-6 делает 2 карточки в ряд) -->
+            <div class="row mt-4 g-4">
+
+                <!-- Карточка 1 -->
+                <div class="col-6">
+                    <div class="card shadow-sm">
+                        <!-- Квадрат сверху с фиксированной высотой, чтобы не распирать страницу -->
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center"
+                             style="height: 150px; width: 100%;">
+                            <span class="text-white-50">Thumbnail</span>
+                        </div>
+                        <!-- Описание и кнопки снизу -->
+                        <div class="card-body">
+                            <p class="card-text text-muted small">
+                                This is a wider card with supporting text below as a natural lead-in to additional content.
+                            </p>
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="col-6">
+                    <div class="card shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 150px; width: 100%;">
+                            <span class="text-white-50">Thumbnail</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-muted small">
+                                This is a wider card with supporting text below as a natural lead-in to additional content.
+                            </p>
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="col-6">
+                    <div class="card shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 150px; width: 100%;">
+                            <span class="text-white-50">Thumbnail</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-muted small">
+                                This is a wider card with supporting text below as a natural lead-in to additional content.
+                            </p>
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="col-6">
+                    <div class="card shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 150px; width: 100%;">
+                            <span class="text-white-50">Thumbnail</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-muted small">
+                                This is a wider card with supporting text below as a natural lead-in to additional content.
+                            </p>
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- Конец строки с карточками -->
+        </div> <!-- Конец правой колонки -->
+
+    </div>
+</div>
+
+</body>
+</html>
