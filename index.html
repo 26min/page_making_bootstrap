@@ -4,23 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bootstrap demo</title>
-    <!-- Подключаем Bootstrap локально, как в вашем примере -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
 </head>
 <body>
-<!-- 1. Весь контент обязательно оборачиваем в container -->
+
 <div class="container-fluid p-0">
 
-    <!-- 2. Главная строка, разделяющая страницу на 4 и 8 -->
     <div class="row p-0">
 
-        <!-- Левая колонка (Меню) -->
+        <!-- Левая колонка -->
         <div class="col-2 bg-dark text-white p-4 d-flex flex-column justify-content-between" style="min-height: 100vh;">
             <div>
                 <h3 class="text-white mb-4">Меню</h3>
                     <div class="list-group list-group-flush">
-                        <!-- Теперь при клике браузер будет запрашивать у сервера нужный файл -->
                         <a href="/index" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🏠 Главная</a>
                         <a href="/catalog" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">🗂️ Каталог</a>
                         <a href="/category" class="list-group-item list-group-item-action bg-transparent text-white border-secondary">📦 Категории</a>
@@ -32,19 +28,13 @@
             <div>
                 <hr class="text-secondary mb-3">
                 <details class="text-white" style="cursor: pointer;">
-
-                        <!-- summary: d-flex и align-items-center выстраивают иконку и текст в одну идеальную строку -->
                         <summary class="d-flex align-items-center list-unstyled text-white">
-
-                            <!-- Иконка пользователя: убрали bg-secondary, теперь она на прозрачном фоне -->
                             <span class="me-2" style="font-size: 1.3rem; min-width: 24px; display: inline-block;">
                                 👤
                             </span>
 
-                            <!-- Слово "Пользователь" вместо имени -->
                             <span class="fw-bold text-truncate small">Пользователь</span>
 
-                            <!-- Стрелочка индикатора, автоматически отодвинутая в правый край -->
                             <small class="text-muted ms-auto">▲</small>
 
                         </summary>
@@ -57,12 +47,11 @@
             </div>
         </div>
 
-        <!-- Правая колонка (Контент) -->
+        <!-- Правая колонка -->
         <div class="col-10 p-4">
             <h2 class="text-center">Главная</h2>
                 <h6 class="text-center text-muted">Вы находитесь на сайте, предназначенном для продажи товаров</h6>
 
-            <!-- 3. Внутренняя строка для карточек товаров -->
             <div class="row mt-4 g-4">
 
                 <!-- Товар 1 -->
@@ -113,11 +102,12 @@
                     </div>
                 </div>
 
-            </div> <!-- Конец строки с карточками -->
-        </div> <!-- Конец правой колонки col-8 -->
+            </div>
+        </div>
 
-    </div> <!-- Конец главной строки row -->
-</div> <!-- Конец контейнера -->
+    </div>
+</div>
 
 </body>
 </html>
+<!-- Комментарий для проверки Git -->
